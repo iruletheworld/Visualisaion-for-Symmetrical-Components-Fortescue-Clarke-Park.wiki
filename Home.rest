@@ -1,0 +1,23 @@
+Welcome to the Visualisaion-for-Symmetrical-Components-Fortescue-Clarke-Park wiki!
+
+Convert Qt files to Python scripts
+=======================================
+
+To convert an Qt5 UI file to PY file, use the following command:
+
+.. code::
+
+    pyuic5 -x [UI filename (*.ui)] -o [Python script name (*.py)]
+
+To convert an Qt5 resource file to PY file, use the following command:
+
+.. code::
+
+    pyrcc5 -o [Python script name (*.py)] [resource file filename (*.qrc)]
+
+If you are using different version of Qt, change the numbers in "pyuic5" and "pyrcc5" accordingly.
+
+Reference:
+
+* https://www.youtube.com/watch?v=Dmo8eZG5I2w
+* https://stackoverflow.com/questions/36673900/importing-resource-file-to-pyqt-code
